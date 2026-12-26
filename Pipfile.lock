@@ -106,12 +106,8 @@
             "version": "==3.1.4"
         },
         "django-cloudinary-storage": {
-            "hashes": [
-                "sha256:95c855c7334141b2a485ea7eb5716de87bb6ce0d848e205debb3a3ab7bbbd49a",
-                "sha256:debd403a5f225c9d35c4af508ff4abc7fdc262129464134b60b2feeb2c44d3e1"
-            ],
-            "index": "pypi",
-            "version": "==0.3.0"
+            "hashes": [],
+            "version": "==0.4.1"
         },
         "django-debug-toolbar": {
             "hashes": [
